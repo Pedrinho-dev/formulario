@@ -235,7 +235,7 @@ export function renderLocationStep(state, errors) {
         ${mapUrls ? `
           <div class="location-map-preview" data-location-preview>
             ${state.location.gpsAccuracy !== null ? `<p>Precisão estimada do dispositivo: ±${state.location.gpsAccuracy} m.</p>` : ""}
-            <iframe class="location-map-frame" title="Ponto de instalação no OpenStreetMap" src="${mapUrls.embed}" loading="lazy"></iframe>
+            <iframe class="location-map-frame" title="Ponto de instalação no OpenStreetMap" src="${mapUrls.embed}" loading="lazy" referrerpolicy="no-referrer"></iframe>
             <a href="${mapUrls.page}" target="_blank" rel="noopener noreferrer">Abrir mapa maior</a>
           </div>
         ` : ""}

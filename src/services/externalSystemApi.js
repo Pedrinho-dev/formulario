@@ -147,7 +147,7 @@ export async function fetchPublicVehicleRules() {
 
 async function uploadFile(signedUrl, file) {
   const data = new FormData();
-  data.append("cacheControl", "3600");
+  data.append("cacheControl", "0");
   data.append("", file, file.name);
   let response;
   try {
